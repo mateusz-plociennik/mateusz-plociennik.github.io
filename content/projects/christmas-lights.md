@@ -10,4 +10,4 @@ sequencing it to music with xLights and Falcon Player.
 
 - Code and research wiki: [github.com/mateusz-plociennik/christmas-lights](https://github.com/mateusz-plociennik/christmas-lights)
 - Show page: [mattyslights.remotefalcon.com](https://mattyslights.remotefalcon.com)
-- Write-up: [How I'm building a Christmas light show with AI agents]({{< relref "/posts/christmas-lights-with-ai-agents.md" >}})
+- Write-up: [Christmas lights 2026]({{< relref "/posts/christmas-lights-2026.md" >}})
